@@ -577,12 +577,12 @@
 "SB_SKIP_ALERT_DURATION" = "Skip alert duration";
 "SB_UNSKIP_ALERT_DURATION" = "Unskip alert duration";
 "SB_MIN_DURATION_SLIDER" = "Minimum segment duration to skip";
-"SHORTS_SPEED_BUTTON" = "Shorts playback speed button";
-"SHORTS_SPEED_BUTTON_DESC" = "Show a playback speed menu button near the top left of Shorts. Restart the app after enabling.";
+"SHORTS_SPEED_BUTTON" = "Shorts left-edge speed swipe";
+"SHORTS_SPEED_BUTTON_DESC" = "Swipe up or down on the left edge of Shorts to adjust playback speed (0.5x-3x). Restart the app after enabling.";
 
 "SHORTS_SPEED_UNAVAILABLE" = "Playback controls unavailable. Try another Short.";
 
-"SHORTS_SPEED_HINT" = "Tap to switch between default speed and 1x. Hold for speed options.";
+"SHORTS_SPEED_HINT" = "Swipe up on the left edge to speed up, or down to slow down.";
 
 // Additional localized status messages
 "CANNOT_CREATE_FILE" = "Cannot create file";

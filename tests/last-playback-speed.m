@@ -100,6 +100,15 @@ int main(void) {
         assert(!YMClaimShortsDefault(shorts, player, player.activeVideo, @"one", 12));
         assert(YMClaimShortsDefault(shorts, player, player.activeVideo, @"two", 12));
         assert(!YMClaimShortsDefault(shorts, player, player.activeVideo, @"three", 13));
+        assert(YMShortsSwipeSpeedValues().count == 9);
+        assert(YMShortsNearestSpeedIndex(0.25f) == 0);
+        assert(YMShortsNearestSpeedIndex(1.0f) == 2);
+        assert(YMShortsNearestSpeedIndex(1.6f) == 4);
+        assert(YMShortsNearestSpeedIndex(5.0f) == 8);
+        assert(YMShortsSwipeTargetIndex(2, -28.0, 28.0) == 3);
+        assert(YMShortsSwipeTargetIndex(2, 28.0, 28.0) == 1);
+        assert(YMShortsSwipeTargetIndex(2, -500.0, 28.0) == 8);
+        assert(YMShortsSwipeTargetIndex(2, 500.0, 28.0) == 0);
         [prefs removePersistentDomainForName:testSuiteName];
         puts("PASS: fixed indexes, last speed, startup resets, new players, ads, holds, invalid values, Shorts");
     }
